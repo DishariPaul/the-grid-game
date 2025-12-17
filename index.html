@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Tic-Tac-Toe</title>
+</head>
+<body>
+  <main class="container" role="main" aria-labelledby="page-title">
+    <section class="hero">
+      <div class="kicker">New — Multiplayer & AI</div>
+      <h1 id="page-title">The Grid Game — choose your match</h1>
+      <p class="lead">
+        Friendly, simple, and a touch of style — play the game of tic-tac-toe with a friend (online or local) or challenge the computer.
+        Pick the mode you want and follow the brief instructions to start a match.
+      </p>
+      <div class="actions" role="group" aria-label="Main actions">
+        <a class="btn" href="./player-to-player.html" title="Play with a friend"><svg width="20" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 12c2.7 0 5-2.3 5-5s-2.3-5-5-5-5 2.3-5 5 2.3 5 5 5zM4 20c0-3.3 4.7-5 8-5s8 1.7 8 5v1H4v-1z" fill="#002a3a" opacity="0.95"/></svg>
+          Play with Friend
+        </a>
+        <a class="btn secondary" href="./player-to-computer.html" title="Play against computer"><svg width="20" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 11h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-8zM7 7h10v2H7z" fill="#001820" opacity="0.95"/></svg>
+          Play vs Computer
+        </a>
+      </div>
+
+      <div class="info" aria-hidden="false">
+        <div class="text">
+          <strong>Quick tip: </strong>
+          <ul>
+            <li>Click <em>"Play with Friend"</em> to create or join a room (online multiplayer). Choose <em>Play vs Computer</em> for a single-player match.</li>
+            <li>On multiplayer, share the room code with your friend. You can also play locally by opening the same page on one device.</li>
+          </ul>
+          <br>
+        </div>
+      </div>
+    </section>
+
+    <aside class="panel" aria-label="Mode information">
+      <h3>Mode details</h3>
+      <div class="mode-list">
+        <div class="mode-card" id="modeFriend">
+          <div class="icon">2P</div>
+          <div class="meta">
+            <div class="title">Player ↔ Player</div>
+            <div class="text"><small>Play with a friend — online room or local pass-and-play. Real-time sync for remote play.</small></div>
+          </div>
+        </div>
+
+        <div class="mode-card" id="modeCPU">
+          <div class="icon">AI</div>
+          <div class="meta">
+            <div class="title">Player ↔ Computer</div>
+            <div class="text"><small>Choose difficulty and play against a simple AI. Great for practice or warm-up.</small></div>
+          </div>
+        </div>
+      </div>
+    </aside>
+  </main>
+</body>
+</html>

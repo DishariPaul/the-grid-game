@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./playarena.css">
+    <title>Player-to-Computer</title>
+</head>
+<body style="overflow-x: hidden;">
+    <div class="arena">
+        <div class="player"><button>Player</button></div>
+        <div class="game">
+            <div id="heading">TIC-TAC-TOE</div>
+            <div id="toeTab">
+                <button class="tabBtn"></button>
+                <button class="tabBtn"></button>
+                <button class="tabBtn"></button>
+                <button class="tabBtn"></button>
+                <button class="tabBtn"></button>
+                <button class="tabBtn"></button>
+                <button class="tabBtn"></button>
+                <button class="tabBtn"></button>
+                <button class="tabBtn"></button>
+            </div>
+            <button id="resetBtn">Start Game</button>
+        </div>
+        <div class="player"><button>Computer</button></div>
+    </div>
+    <script src="./pc.js" defer></script> <!--used defer, as it only runs after the DOM is ready, and doesn't block the html-->
+</body>
+</html>

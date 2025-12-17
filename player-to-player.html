@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./playarena.css">
+    <title>Player-to-Player</title>
+</head>
+<body style="overflow-x: hidden;">
+    <div class="room-bar">
+        <div class="room-row">
+            <button id="createRoom" class="userbtns">Create Room</button>
+            <div id="roomDisplay" class="room-status">Room Code</div>
+        </div>
+        <div class="room-row">
+            <input id="roomInput" class="codeInput" placeholder="Enter room code" />
+            <button id="joinRoom" class="userbtns">Join Room</button>
+        </div>
+    </div>
+    <div class="arena">
+        <div class="player"><button>Player 1</button></div>
+        <div class="game">
+            <div id="heading">TIC-TAC-TOE</div>
+            <div id="toeTab">
+                <button class="tabBtn"></button>
+                <button class="tabBtn"></button>
+                <button class="tabBtn"></button>
+                <button class="tabBtn"></button>
+                <button class="tabBtn"></button>
+                <button class="tabBtn"></button>
+                <button class="tabBtn"></button>
+                <button class="tabBtn"></button>
+                <button class="tabBtn"></button>
+            </div>
+            <div style="display: flex; flex-direction: row;">
+                <button id="resetBtn" type="button" onclick="forceReset()">Reset Game</button>
+                <button id="endGameBtn" type="button">End Game</button>
+            </div>
+        </div>
+        <div class="player"><button>Player 2</button></div>
+    </div>
+    
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="./pp-client.js"></script>
+</body>
+</html>

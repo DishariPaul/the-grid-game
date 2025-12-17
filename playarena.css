@@ -1,0 +1,182 @@
+/*====COMMON FOR BOTH THE PLAYER MODES====*/
+body{
+    background-color: #000428da;
+}
+body::-webkit-scrollbar{
+    visibility: hidden;
+}
+.arena{
+    display: grid;
+    grid-template-columns: repeat(3,2fr);
+}
+.player{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.player button{
+    background-color: #f5f9fbb7;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 30px;
+    border: 3px solid #154b6f;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 30px;
+    color: #154b6f;
+    width: 200px;
+    height: 200px;
+}
+.player button:hover{
+    position: fixed;
+}
+.game{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+#heading{
+    margin: 20px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 80px;
+    color: #a9e7fd;
+}
+#toeTab {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    padding: 25px;
+    border-radius: 20px;
+    background: linear-gradient(150deg, #60cef6, #2980B9);
+    box-shadow: 0 0 22px #365863;
+    margin-bottom: 50px;
+}
+.tabBtn{
+    background: #d8f0f9;
+    width: 100px;
+    height: 100px;
+    border-radius: 30px;
+    border: 2px solid #2980B9;   
+}
+.tabBtn:hover{
+    transform: scale(1.02);
+    cursor: crosshair;
+}
+.winHead{
+    color: antiquewhite;
+    -webkit-text-stroke: #2980B9;
+    font-size: 90px;
+}
+.winBox{box-shadow: 0 0 10px 3px rgba(252, 251, 243, 0.75);}
+.sym{
+    background-color: #2980B9;
+    font-size: 80px;
+    font-weight: 300;
+    color: #60cef6;
+    -webkit-text-stroke: 2px #365863;
+}
+#resetBtn{
+    margin: 25px;
+    border: 3px solid #a9e7fd;
+    border-radius: 20px;
+    background: transparent;
+    color: #a9e7fd;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 1.5rem;
+    padding: 15px;
+    transition: transform 0.5s ease, color 0.5s ease;
+}
+#resetBtn:hover{
+    cursor: pointer;
+    transform: scale(1.02);
+    border: 0;
+    box-shadow: 0 0 12px #365863;
+    color: #154b6f;
+    background-color: #a9e7fd;
+}
+
+/*===PLAYER-TO-COMPUTER===*/
+#heading.computer-turn{
+    font-size: 60px;
+}
+
+/*===PLAYER-TO-PLAYER===*/
+/* Top-left room controls */
+.room-bar {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background: rgba(21, 75, 111, 0.393);
+  backdrop-filter: blur(8px);
+  padding: 12px 16px;
+  border-radius: 16px;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.room-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+/* Buttons */
+.userbtns {
+  background: #1f6fa5;
+  color: #e8f7ff;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+.userbtns:hover {
+  background: #5fb6ef;
+  transform: translateY(-2px);
+}
+/* Room code input */
+.codeInput {
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.34);
+  color: #e8f7ff;
+  padding: 10px 14px;
+  border-radius: 12px;
+  font-size: 14px;
+  width: 160px;
+  outline: none;
+}
+.codeInput::placeholder {
+  color: #e8f7ff;
+}
+.room-status {
+    margin-left: 10px;
+    color: #e8f7ff;
+    font-size: 14px;
+    white-space: pre-line;
+}
+.endgame{
+    margin: 25px;
+    border: 3px solid #a9e7fd;
+    border-radius: 20px;
+    background: transparent;
+    color: #a9e7fd;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 1.5rem;
+    padding: 15px;
+    transition: transform 0.5s ease, color 0.5s ease;
+}
+.endgame:hover{
+    cursor: pointer;
+    transform: scale(1.02);
+    border: 0;
+    box-shadow: 0 0 12px #365863;
+    color: #154b6f;
+    background-color: #a9e7fd;
+}
+
+#roomDisplay {
+    white-space: pre-line;
+}
